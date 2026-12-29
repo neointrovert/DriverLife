@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toshkent Simulator</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="vaqt" class="quti"></div>
+<div id="pul" class="quti"></div>
+<div id="vazifa" class="quti" hidden></div>
+<div id="xabar"></div>
+<canvas id="minimap" width="220" height="220"></canvas>
+<div id="telefon" hidden>
+  <h2>Telefon</h2>
+  <button id="taksi">Taksi buyurtmasini olish</button>
+  <button id="erkin">Erkin rejim</button>
+  <button id="ovoz">Ovozni yoqish / o‘chirish</button>
+  <p id="stat"></p>
+  <canvas id="xarita" width="300" height="300"></canvas>
+  <small>Yopish: Tab</small>
+</div>
+<div id="yuklash">Yuklanmoqda…</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
